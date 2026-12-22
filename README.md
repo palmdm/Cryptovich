@@ -1,5 +1,7 @@
 # Cryptovich
 
+The sudden announcement of a new version of the project! I didn't forget about it, it was just that I had problems accessing some tools, I live a little far away and the Internet is poor.
+
 > [!NOTE]
 > The project was previously called 4tip, so in preparation for version 1.0 a migration was made to the new name, but in some places the old name still remains. In the invitation codes generated for 4TIP registration, “4TIP” remains at the beginning of the code to make the code type easier to identify and understand.
 
